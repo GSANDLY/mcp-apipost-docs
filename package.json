@@ -1,0 +1,40 @@
+{
+  "name": "mcp-apipost-docs",
+  "version": "1.1.0",
+  "description": "MCP server that parses Apipost API documentation pages into structured interface details",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-apipost-docs": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node src/login.js",
+    "auth:status": "node src/auth-status.js",
+    "test": "node --test test/*.test.js && node test/auth-smoke.mjs"
+  },
+  "keywords": ["mcp", "apipost", "api-docs"],
+  "author": "gsandly",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gsandly/mcp-apipost-docs.git"
+  },
+  "homepage": "https://github.com/gsandly/mcp-apipost-docs#readme",
+  "bugs": {
+    "url": "https://github.com/gsandly/mcp-apipost-docs/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "parse-cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "playwright": "^1.49.0"
+  }
+}

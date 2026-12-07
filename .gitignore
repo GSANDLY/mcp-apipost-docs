@@ -1,0 +1,26 @@
+node_modules/
+.npm-cache/
+dist/
+build/
+coverage/
+
+# 凭据与本地状态
+.env
+.env.*
+!.env.example
+.npmrc
+auth.json
+*.storage-state.json
+
+# 本地调试产物
+*.log
+debug-output/
+.chrome-profile/
+test-output/
+*.tmp
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
