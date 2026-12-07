@@ -2,6 +2,8 @@
 
 一个 MCP（Model Context Protocol）服务器，能把 Apipost 在线接口文档解析成结构化 JSON，供 Agent 直接读取。
 
+源码仓库：<https://github.com/GSANDLY/mcp-apipost-docs>
+
 > **非官方项目**：与 Apipost 官方无任何关联，未获其授权或背书。
 >
 > **使用前请知悉**
