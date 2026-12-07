@@ -18,11 +18,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gsandly/mcp-apipost-docs.git"
+    "url": "git+https://github.com/GSANDLY/mcp-apipost-docs.git"
   },
-  "homepage": "https://github.com/gsandly/mcp-apipost-docs#readme",
+  "homepage": "https://github.com/GSANDLY/mcp-apipost-docs#readme",
   "bugs": {
-    "url": "https://github.com/gsandly/mcp-apipost-docs/issues"
+    "url": "https://github.com/GSANDLY/mcp-apipost-docs/issues"
   },
   "engines": {
     "node": ">=18"
